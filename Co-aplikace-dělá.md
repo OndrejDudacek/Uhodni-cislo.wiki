@@ -1,3 +1,1 @@
-## Registrace
-## Login
-## Uhodni číslo
+Hra s login/registracnim systemem

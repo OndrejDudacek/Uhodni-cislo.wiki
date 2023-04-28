@@ -16,4 +16,10 @@ Metoda "**backLogin_Click**" se volá po stisknutí tlačítka "**Back to login*
 Celkově se tedy v této části kódu tvoří a zpracovává registrační formulář, získávají se přístupy k Firestore databázi a ukládají se noví uživatelé do databáze.
 
 ## Login
+Tento kód obsahuje implementaci funkcionality pro přihlášení do aplikace a ověření hesla. Po kliknutí na tlačítko "**Login**" se provede ověření, zda jsou vyplněny oba textová pole pro uživatelské jméno a heslo. Pokud nejsou vyplněny, zobrazí se chybová zpráva. Pokud jsou obě pole vyplněny, tak se získají data z Firestore databáze. Pokud je uživatelské jméno nalezeno, ověří se, zda zadané heslo odpovídá heslu v databázi. Pokud heslo odpovídá, zobrazí se hlavní formulář aplikace "**frmUhodniCislo**" a přihlašovací formulář "**Login**" se skryje. Pokud heslo neodpovídá nebo uživatelské jméno není nalezeno, zobrazí se chybová zpráva. 
+
+Dále je v kódu implementováno tlačítko "**Create account**", které zobrazí formulář pro registraci nového uživatele "**frmRegister**". Pokud je uživatel registrován, může se pomocí nově vytvořeného účtu přihlásit do aplikace. 
+
+Kromě toho kód obsahuje metodu pro zobrazení/zakrytí hesla a metodu pro vymazání vstupních polí. Pro komunikaci s Firestore databází se používá knihovna "**Google.Cloud.Firestore**".
+
 ## Hra

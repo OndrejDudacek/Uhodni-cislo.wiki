@@ -1,1 +1,7 @@
-Zapni a hraj
+## Registrace
+
+
+## Login
+
+
+## Hra

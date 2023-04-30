@@ -1,4 +1,4 @@
-Zde je pár příkladů, jak by se dala aplikace vypelšit:
+Zde je pár příkladů, jak by se dala aplikace **vypelšit**:
 
 1. Upgrade uživatelského rozhraní - aktuální verze aplikace je velmi jednoduchá a minimalistická. V budoucnu by se mohlo pracovat na vylepšení uživatelského rozhraní, aby bylo přívětivější a atraktivnější pro uživatele.
 
@@ -6,7 +6,7 @@ Zde je pár příkladů, jak by se dala aplikace vypelšit:
 
 3. Vytvoření verze pro mobilní zařízení - aplikace by mohla být přizpůsobena pro mobilní zařízení, což by umožnilo hrát hru kdykoliv a kdekoliv.
 
-Reálné využití této aplikace by mohlo být v různých oblastech, jako je například:
+**Reálné využití** této aplikace by mohlo být v různých oblastech, jako je například:
 
 1. Vzdělávání - kód této aplikace by mohl být veřejně přístupný a mohl by sloužit jako pomůcka a předloha pro učitele programování.
 

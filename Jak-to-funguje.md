@@ -23,3 +23,12 @@ Dále je v kódu implementováno tlačítko "**Create account**", které zobraz�
 Kromě toho kód obsahuje metodu pro zobrazení/zakrytí hesla a metodu pro vymazání vstupních polí. Pro komunikaci s Firestore databází se používá knihovna "**Google.Cloud.Firestore**".
 
 ## Hra
+Tento kód reprezentuje jednoduchou hru UhodniCislo, ve které hráč hádá náhodně vygenerované číslo mezi 1 a 100. Po stisknutí tlačítka "**Generate**" se vygeneruje nové číslo a zobrazí se tři nápovědy o tom, jaké toto číslo je (větší než dané číslo, sudé/liché, obsahuje číslici 1, atd.). Hráč pak hádá číslo v textovém poli a po stisknutí tlačítka "Insert" se zobrazí zpráva, zda bylo hádané číslo správné či nikoliv.
+
+Metoda "**GenerateNumber**" generuje náhodné celé číslo mezi 1 a 100, které se poté používá v dalších metodách.
+
+Metoda "**WriteClues**" generuje tři různé nápovědy o tomto náhodném čísle. Tyto nápovědy se zobrazují na formuláři v textboxech "**Hint1**", "**Hint2**" a "**Hint3**".
+
+Metoda "**GenerateClues**" generuje náhodnou nápovědu na základě náhodně vygenerovaného čísla mezi 1 a 4. Podle toho, jaké číslo je vygenerováno, se zobrazí nápověda o tomto čísle.
+
+Po stisknutí tlačítka "**Insert**" se kontroluje, zda bylo v textovém poli "**txtInsret**" vloženo nějaké číslo. Pokud ne, zobrazí se chybová zpráva. Pokud ano, porovná se toto číslo s náhodně vygenerovaným číslem "**number**". Pokud jsou oba stejné, zobrazí se zpráva, že hráč uhodl číslo. V opačném případě se zobrazí chybová zpráva.

@@ -4,7 +4,7 @@
 3. Zadejste heslo znovu pro ověření
 4. Klikněte na tlačítko **Regsiter**
 
-Pokud se ukáže zpráva oznamující úspěšnou registraci, klikněte na tlačítko **back to Login** a tam se přihlaste pomocí svého nvě vytvořeného účtu. Pokud ne zkontrolujte zda se helsa shodují. Také můžete zkusit zadat nové username.
+Pokud se ukáže zpráva oznamující úspěšnou registraci, klikněte na tlačítko **back to Login** a tam se přihlaste pomocí svého nově vytvořeného účtu. Pokud ne zkontrolujte zda se helsa shodují. Také můžete zkusit zadat nové username.
 
 ## Login
 1. Zadejte username

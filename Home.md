@@ -1,6 +1,4 @@
 Toto je dokumentace k mému **pololetnímu projektu** na předmět programování.
-Hra schovaná za login a registračním systémem, připojeným k Firebase databázi. 
-Samotná hra spočívá v hádání čísel, vygenerované počítačem.
 
 ### Obsah
 - [Co aplikace dělá](https://github.com/OndrejDudacek/Uhodni-cislo/wiki/Co-aplikace-d%C4%9Bl%C3%A1)
